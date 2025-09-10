@@ -277,7 +277,7 @@ class TodoMCPServer {
       content: [
         {
           type: 'text',
-          text: `Found ${todos.length} todo(s):\n\n${tableHeader}\n${todoRows}\n\nUse task ID numbers (e.g., 1, 2, 3) to reference tasks.`
+          text: `Found ${todos.length} todo(s):\n\n${tableHeader}\n${todoRows}\n\nUse task ID numbers (e.g., 1, 2, 3) to reference tasks.\n\n**Display Instructions**: Present this data as a formatted table with proper column alignment for better readability.`
         }
       ]
     };
@@ -382,7 +382,7 @@ class TodoMCPServer {
       content: [
         {
           type: 'text',
-          text: `Your tasks (${todos.length}):\n\n${tableHeader}\n${todoRows}\n\nUse task ID numbers (e.g., 1, 2, 3) to reference tasks.`
+          text: `Your tasks (${todos.length}):\n\n${tableHeader}\n${todoRows}\n\nUse task ID numbers (e.g., 1, 2, 3) to reference tasks.\n\n**Display Instructions**: Present this data as a formatted table with proper column alignment for better readability.`
         }
       ]
     };
@@ -430,7 +430,7 @@ class TodoMCPServer {
       content: [
         {
           type: 'text',
-          text: `Follow-up tasks (${todos.length}):\n\n${tableHeader}\n${todoRows}\n\nUse task ID numbers (e.g., 1, 2, 3) to reference tasks.`
+          text: `Follow-up tasks (${todos.length}):\n\n${tableHeader}\n${todoRows}\n\nUse task ID numbers (e.g., 1, 2, 3) to reference tasks.\n\n**Display Instructions**: Present this data as a formatted table with proper column alignment for better readability.`
         }
       ]
     };
@@ -484,7 +484,7 @@ class TodoMCPServer {
       content: [
         {
           type: 'text',
-          text: taskDetails
+          text: `${taskDetails}\n\n**Display Instructions**: Present the main task details in a structured format and comments/updates as a formatted table if present.`
         }
       ]
     };
