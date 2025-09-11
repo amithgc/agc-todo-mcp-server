@@ -214,7 +214,7 @@ class TodoMCPServer {
       description: args.description,
       list: args.list,
       owner: args.owner,
-      eta: args.eta ? DateUtils.parseRelativeDate(args.eta) : undefined
+      eta: args.eta ? DateUtils.parseRelativeDate(args.eta) : DateUtils.getCurrentDateOnly()
     };
 
     const todo = this.todoManager.addTodo(input);
